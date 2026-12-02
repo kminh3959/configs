@@ -47,7 +47,7 @@
       "prefabName": "data/prefabs/ico_sb",
       "position": 0,
       "type": 1,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false
     },
     {
@@ -69,14 +69,14 @@
       "prefabName": "data/prefabs/ico_volta",
       "position": 0,
       "type": 1,
-      "isEnable": true
+      "isEnable": false
     },
     {
       "gameID": 325,
       "prefabName": "data/prefabs/ico_volta-balance",
       "position": 0,
       "type": 1,
-      "isEnable": true
+      "isEnable": false
     },
     {
       "gameID": 15,
@@ -182,7 +182,7 @@
       "prefabName": "data/prefabs/ico_c5-baucua-livestream",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -190,7 +190,7 @@
       "prefabName": "data/prefabs/ico_c5-rongho-livestream",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -198,7 +198,7 @@
       "prefabName": "data/prefabs/ico_c5-bacc-livestream",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -206,7 +206,7 @@
       "prefabName": "data/prefabs/ico_c5-xocdialive",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -214,7 +214,7 @@
       "prefabName": "data/prefabs/ico_c5-sicbo-livestream",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -222,7 +222,7 @@
       "prefabName": "data/prefabs/ico_c5-xocdiajackpot",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -230,7 +230,7 @@
       "prefabName": "data/prefabs/ico_c5-baclongbao",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -238,7 +238,7 @@
       "prefabName": "data/prefabs/ico_c5-taixiujackpot",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -246,7 +246,7 @@
       "prefabName": "data/prefabs/ico_c5-roullet",
       "position": 1,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "typeGame": 1
     },
     {
@@ -551,7 +551,7 @@
       "prefabName": "data/prefabs/ico_evo-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false,
       "typeGame": 1
     },
@@ -560,7 +560,7 @@
       "prefabName": "data/prefabs/ico_via-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false,
       "typeGame": 1
     },
@@ -578,7 +578,7 @@
       "prefabName": "data/prefabs/ico_vivo-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false,
       "typeGame": 1
     },
@@ -587,7 +587,7 @@
       "prefabName": "data/prefabs/ico_dream-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false,
       "typeGame": 1
     },
@@ -596,7 +596,7 @@
       "prefabName": "data/prefabs/ico_pragmatic-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false,
       "typeGame": 1
     },
@@ -605,7 +605,7 @@
       "prefabName": "data/prefabs/ico_bti-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false
     },
     {
@@ -613,7 +613,7 @@
       "prefabName": "data/prefabs/ico_saba-live",
       "position": 4,
       "type": 2,
-      "isEnable": true,
+      "isEnable": false,
       "isLandscape": false
     },
     {
