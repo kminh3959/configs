@@ -4,11 +4,11 @@
   "iFrame_domain": "https://rs.megstatic.com/",
   "rs_domain": "https://refactor.megstatic.com/",
   "lp_domains": {
-    "gem": "https://gemwin.bike/",
+    "gem": "https://gemwin.here/",
     "sao.vip": "https://sao.vip/"
   },
   "web_domains": {
-    "gem": "https://web.gemwin.bike/",
+    "gem": "https://web.gemwin.here/",
     "sao.vip": "https://play.sao.vip/"
   },
   "streamUrls": {
