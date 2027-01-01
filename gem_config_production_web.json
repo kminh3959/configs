@@ -13,7 +13,7 @@
   },
   "streamUrls": {
     "stream": {
-      "tx88_livestream_auth_video_url": "internal/livestream_page/sicbolive_withautoplay_02w.html",
+      "tx88_livestream_auth_video_url": "internal/livestream_page/sicbolive_withautoplay_04w.html",
       "bacc_livestream_video_url": "internal/livestream_page/baccarat_live_withautoplay.html",
       "tx_livestream_video_url": "internal/livestream_page/taixiulive_withautoplay_213_017d.html",
       "tx_livestream_video_url_nosound": "internal/livestream_page/taixiulive_nosound_213_017d.html",
@@ -23,7 +23,7 @@
     },
     "j_stream": {
       "bacc_livestream_video_url": "internal/livestream_page/bcrlive_withautoplay_jstream_05w.html",
-      "tx88_livestream_auth_video_url": "internal/livestream_page/sicbolive_withautoplay_jstream_05w.html",
+      "tx88_livestream_auth_video_url": "internal/livestream_page/sicbolive_withautoplay_jstream_06w.html",
       "xdtt_livestream_video_url": "xdttlive_withautoplay_jstream_07w.html",
       "tx_livestream_video_url": "internal/livestream_page/txlive_withautoplay_jstream_01w.html",
       "tx_livestream_video_url_nosound": "internal/livestream_page/txlive_nosound_jstream_01w.html",
